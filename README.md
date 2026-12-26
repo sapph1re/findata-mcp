@@ -1,6 +1,8 @@
 # FinData MCP
 
 [![MCP.Directory](https://img.shields.io/badge/MCP.Directory-listed-blue)](https://mcp.directory/servers?q=findata-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sapph1re-findata-mcp-a8d7f574/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sapph1re-findata-mcp-a8d7f574)
+
 
 > Stock market data, company fundamentals, FRED macroeconomic indicators, SEC EDGAR filings, and cryptocurrency prices for AI agents — all in one MCP server. Free trial: 50 calls/day. Pay-per-use: $0.01/call via x402 micropayments on Base. No signup, no API key.
 
